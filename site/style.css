@@ -1,0 +1,267 @@
+/* ===== VARIÁVEIS DE COR ===== */
+:root {
+  --cor-amarelo: #FBF5A7;
+  --cor-rosa: #FF97D0;
+  --cor-magenta: #FF62BB;
+  --cor-roxo: #B331F1;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 160px); /* altura da tela menos header e footer */
+  background-color: #fdfafc; /* fundo levemente rosado/limpo */
+  padding: 20px;
+}
+
+/* ===== CABEÇALHO ===== */
+.navbar.bg-dark {
+  background-color: #2a0a3d !important; /* Fundo escuro para destacar as cores neon */
+  border-bottom: 4px solid var(--cor-magenta);
+}
+
+.navbar-brand img {
+  display: block;
+  max-height: 100px;
+  width: auto;
+  background-color: transparent;
+}
+
+.navbar-brand {
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+}
+
+.navbar-nav .nav-link {
+  color: var(--cor-amarelo) !important;
+  font-weight: 600;
+  transition: color 0.2s ease;
+  position: relative; /* Necessário para o badge do carrinho */
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ffffff !important;
+}
+
+.navbar-nav .nav-item.active .nav-link {
+  color: var(--cor-rosa) !important;
+}
+
+.navbar-toggler {
+  border-color: var(--cor-amarelo);
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23FBF5A7' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* Botão de usuário (Olá, Nome) */
+#user-info {
+  background-color: var(--cor-roxo);
+  color: #ffffff;
+  border: none;
+  font-weight: 600;
+}
+
+#user-info:hover {
+  background-color: var(--cor-magenta);
+  color: #ffffff;
+}
+
+/* ===== GRID DE PRODUTOS ===== */
+.grid-produtos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  border: 2px solid transparent;
+  box-shadow: 0 4px 14px rgba(179, 49, 241, 0.08); /* Sombra roxa suave */
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: var(--cor-magenta);
+  box-shadow: 0 10px 24px rgba(255, 98, 187, 0.25);
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  background: #fdfafc;
+}
+
+.nome-produto {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: var(--cor-roxo);
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.descricao {
+  font-size: 14px;
+  color: #666;
+  flex: 1;
+}
+
+.preco {
+  font-size: 18px;
+  font-weight: bold;
+  color: #2a0a3d;
+  background: var(--cor-amarelo);
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-left: 10px;
+  white-space: nowrap;
+}
+
+/* ===== FORMULÁRIOS ===== */
+form {
+  background: #ffffff;
+  padding: 30px 40px;
+  border-radius: 16px;
+  border-top: 6px solid var(--cor-magenta);
+  box-shadow: 0 8px 24px rgba(179, 49, 241, 0.12);
+  width: 100%;
+  max-width: 500px;
+}
+
+form h1 {
+  color: var(--cor-roxo);
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: var(--cor-roxo);
+}
+
+.input_texto,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 2px solid #e0d0f0;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #2a0a3d;
+  background: #fff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  outline: none;
+}
+
+.input_texto:focus,
+select:focus {
+  border-color: var(--cor-magenta);
+  box-shadow: 0 0 0 3px rgba(255, 98, 187, 0.25);
+}
+
+.input_texto[readonly] {
+  background-color: #f5f0fa;
+  color: #6c757d;
+  cursor: not-allowed;
+  border: 2px solid #e0d0f0;
+}
+
+select:disabled {
+  background-color: #f5f0fa;
+  color: #6c757d;
+  cursor: not-allowed;
+  border: 2px solid #e0d0f0;
+}
+
+/* ===== BOTÃO ENVIAR ===== */
+.btn_enviar {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 30px;
+  background-color: var(--cor-magenta);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn_enviar:hover {
+  background-color: var(--cor-roxo);
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(179, 49, 241, 0.45);
+}
+
+.btn_enviar:active {
+  background-color: #2a0a3d;
+  transform: translateY(0);
+}
+
+/* ===== LINKS ===== */
+form a {
+  color: var(--cor-roxo);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+form a:hover {
+  color: var(--cor-magenta);
+  text-decoration: underline;
+}
+
+/* ===== TOAST ===== */
+.toast.bg-success {
+  background-color: var(--cor-roxo) !important;
+}
+
+.toast.bg-danger {
+  background-color: var(--cor-magenta) !important; /* Rosa como alerta no lugar do vermelho */
+}
+
+#navbar-custom {
+  background-color: #2a0a3d !important;
+}
+
+/* ===== BADGE DO CARRINHO (Bolinha de contagem no menu) ===== */
+.badge-carrinho {
+  display: inline-block;
+  background-color: var(--cor-amarelo);
+  color: #2a0a3d;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: 50%;
+  min-width: 18px;
+  height: 18px;
+  line-height: 18px;
+  text-align: center;
+  padding: 0 4px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+/* ===== ITEM DO CARRINHO ===== */
+.item-carrinho {
+  flex-direction: row !important;
+}
